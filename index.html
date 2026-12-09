@@ -1,186 +1,773 @@
-<!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Mohammad Rayyan</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
-		<!-- Wrapper -->
-			<div id="wrapper" class="fade-in">
+  <!--
+    Content Security Policy
+    GitHub Pages cannot send custom HTTP headers, so the policy ships as a <meta> tag.
+    - Scripts and styles may only come from this site ('self'); no inline JS, no inline event handlers.
+    - Google Fonts is the only third-party origin (stylesheet + font files).
+    - frame-ancestors / report-uri are ignored inside <meta>, so they are intentionally omitted.
+    If you add a third-party script later, add its origin to script-src.
+  -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
 
-				<!-- Intro -->
-					<div id="intro">
-						<h1>Mohammad Rayyan<br />
-						</h1>
-						<p>Business Anlayst professional skilled in Microsoft SQL Server, Power BI, Python, Microsoft Excel<br />
-						<a href="https://www.linkedin.com/in/mohammad-rayyan-968a91303/" target="_blank"> @LinkedIn</a>
-						</p>
-						<ul class="actions">
-							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
-						</ul>
-					</div>
+  <title>Mohammad Rayyan | IT Business Analyst in Doha, Qatar</title>
+  <meta name="description" content="Mohammad Rayyan is an IT Business Analyst in Doha, Qatar: BRDs and FRDs, UAT and QA testing, SLA monitoring and stakeholder alignment across technical and business teams.">
+  <meta name="author" content="Mohammad Rayyan">
+  <link rel="canonical" href="https://m7ray.github.io/portfolio/">
 
-				<!-- Header -->
-					<header id="header">
-						<span class="logo">Portfolio</span>
-					</header>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohammad Rayyan | IT Business Analyst">
+  <meta property="og:description" content="Business analysis, requirements documentation, UAT and SLA monitoring. Based in Doha, Qatar.">
+  <meta property="og:url" content="https://m7ray.github.io/portfolio/">
+  <meta name="twitter:card" content="summary">
 
-				<!-- Nav -->
-					<nav id="nav">
-						<ul class="links">
-							<li class="active"><a href="index.html">Projects</a></li>
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0A0714" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F6F5FC" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
-						</ul>
-						<ul class="icons">
-							<li><a href="https://www.linkedin.com/in/mohammad-rayyan-968a91303/" target="_blank" class="icon brands alt fa-linkedin"><span class="label">linkedin</span></a></li>
-							<li><a href="https://github.com/M7Ray" target="_blank" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-						</ul>
-					</nav>
+  <!-- Sets the colour theme before first paint (no flash). Must stay a blocking script in <head>. -->
+  <script src="assets/js/theme-init.js"></script>
 
-				<!-- Main -->
-					<div id="main">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&amp;family=Martian+Mono:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <!-- Icon sprite. Paths from Lucide (https://lucide.dev, ISC licence), inlined so no icon library is needed. -->
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></symbol>
+    <symbol id="i-pointer" viewBox="0 0 24 24"><path d="M22 14a8 8 0 0 1-8 8"/><path d="M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1"/><path d="M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10"/><path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol>
+  </svg>
 
-						<!-- Featured Post -->
-							<article class="post featured">
-								<header class="major">
-									
-									<h2><a href="https://github.com/M7Ray/Senior-Project"> Senior Design Project - Qatar University<br />
-									</a></h2>
-									<p> This project aims to develop a cost-effective, high-performance tracking device for marathon runners using TTGO LoRa32, GT-U7, and MPU6050.
-										The system will record positions, measure times, and integrate with an administration platform, while a data collection station will process
-										 and analyze runner information. GPS and motion sensors will detect shortcuts, monitor movements, and trigger alerts in case of health risks such 
-										as fainting or collapse.</p>
-								</header>
-									<a href="https://github.com/M7Ray/Senior-Project" class="image fit"><img src="images/Senior.jpg" alt="" /></a>
-								<ul class="actions special">
-									<li><a href="https://github.com/M7Ray/Senior-Project" class="button large" target="_blank">View Project</a></li>
-								</ul>
-							</article>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-						<!-- Posts -->
-							<section class="posts">
-								<article>
-									<header>
-										<h2><a href="https://github.com/M7Ray/CreditCardAnalysis/tree/main">Credit Card Analysis - Power BI <br />
-										</a></h2>
-									</header>
-									<a href="https://github.com/M7Ray/CreditCardAnalysis/tree/main" class="image fit"><img src="images/Credit-Card.jpg" alt="" /></a>
-									<p>This project offers insights on consumer spending patterns across various credit card kinds, expenditure categories, cities,
-										and time periods by utilizing transaction data. Businesses and financial institutions can use the dashboard's highlighted patterns
-										to better understand consumer preferences and pinpoint important areas for strategic expansion.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/M7Ray/CreditCardAnalysis/tree/main" class="button">View Project</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<h2><a href="https://github.com/M7Ray/Heart-Disease-Detection/tree/main">Heart Disease Detection - machine learning <br />
-										</a></h2>
-									</header>
-									<a href="https://github.com/M7Ray/Heart-Disease-Detection/tree/main" class="image fit"><img src="images/Heart.png" alt="" /></a>
-									<p>Early prediction of heart failure can help healthcare professionals to intervene before the condition worsens and lead to severe
-										complications. By analyzing and building a machine learning model, a heart failure is predicted using patient demographics,
-										clinical and lab measurements, and other risk factors.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/M7Ray/Heart-Disease-Detection/tree/main" class="button">View Project</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<h2><a href="https://github.com/M7Ray/House-Pricing/tree/main">House Pricing - python <br />
-										</a></h2>
-									</header>
-									<a href="https://github.com/M7Ray/House-Pricing/tree/main" class="image fit"><img src="images/House.jpg" alt="" /></a>
-									<p>The main goal of this project, is to ascertain the market value of houses based on a variety of property attributes. 
-										In this project, a dataset that includes information on homes sold between May 2014 and May 2015 is analyzed. Key features
-										are used to explore, analyze, and create predictive models for housing prices.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/M7Ray/House-Pricing/tree/main" class="button">View Project</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<h2><a href="https://github.com/M7Ray/Sales">Sales Analysis - SQL - Power bi<br />
-										</a></h2>
-									</header>
-									<a href="https://github.com/M7Ray/Sales" class="image fit"><img src="images/sales.png" alt="" /></a>
-									<p>Using SQL Server and Power BI for data processing, storage, and visualization, the project offers a comprehensive
-										study of sales performance. The dashboards created are: Sales Overview, Customer Details, and Product Details.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/M7Ray/Sales" class="button">View Project</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<h2><a href="https://github.com/M7Ray/M7Ray-HR-Analysis/tree/main">HR analysis - power bi<br />
-										</a></h2>
-									</header>
-									<a href="https://github.com/M7Ray/M7Ray-HR-Analysis/tree/main" class="image fit"><img src="images/HR-analytics.jpg" alt="" /></a>
-									<p>This Power BI dashboard offers a thorough examination of employee attrition inside an organization in order to spot trends 
-										and insights. The dashboard is set up to provide a brief but thorough overview of the aspects influencing employee resignation,
-										broken down into job-related and demographic factors.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/M7Ray/M7Ray-HR-Analysis/tree/main" class="button">View Project</a></li>
-									</ul>
-								</article>
-			
-								
-							</section>
+  <!-- ============ Header ============ -->
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Mohammad Rayyan, back to top">
+        <span class="brand__mark" aria-hidden="true">MR</span>
+        <span class="brand__name" aria-hidden="true">Mohammad Rayyan</span>
+      </a>
 
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#experience">Experience</a></li>
+          <li><a class="nav__link" href="#cases">Case studies</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cv" href="assets/cv.pdf" download="Mohammad-Rayyan-IT-Business-Analyst-CV.pdf">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+          <span>Download CV</span>
+        </a>
+      </nav>
 
+      <div class="site-header__actions">
+        <a class="btn btn--outline btn--small header-cv" href="assets/cv.pdf" download="Mohammad-Rayyan-IT-Business-Analyst-CV.pdf" aria-label="Download CV (PDF)">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+          <span>CV</span>
+        </a>
 
-			
-							<section class="split contact" style="display: flex; flex-wrap: wrap;">
-								<div style="flex: 1 1 45%; min-width: 200px;">
-									<h3>Address</h3>
-									<p>Doha, Qatar</p>
-								</div>
-								<div style="flex: 1 1 45%; min-width: 200px;">
-									<h3>Phone</h3>
-									<p>(974) 7447 9806</p>
-								</div>
-								<div style="flex: 1 1 45%; min-width: 200px;">
-									<h3>Email</h3>
-									<p>mo7amad.rayyan@gmail.com</p>
-								</div>
-								<div style="flex: 1 1 45%; min-width: 200px;">
-									<h3>Social</h3>
-									<ul class="icons alt">
-										<li><a href="https://www.linkedin.com/in/mohammad-rayyan-968a91303/" target="_blank" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
-										<li><a href="https://github.com/M7Ray" target="_blank" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-									</ul>
-								</div>
-							</section>
-							
-						</footer>
-							
-							
+        <button class="theme-switch" type="button" role="switch" aria-checked="true" aria-label="Dark mode" title="Switch between dark and light mode" data-theme-toggle>
+          <span class="theme-switch__thumb" aria-hidden="true"></span>
+          <span class="theme-switch__icon theme-switch__icon--moon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-moon"/></svg></span>
+          <span class="theme-switch__icon theme-switch__icon--sun" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-sun"/></svg></span>
+        </button>
 
-				<!-- Copyright -->
-					<div id="copyright">
-						<ul><li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
-					</div>
+        <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-menu-toggle>
+          <svg class="icon icon--open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg>
+          <svg class="icon icon--close" aria-hidden="true" focusable="false"><use href="#i-x"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
-			</div>
+  <main id="main">
+    <!-- ============ Hero ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__grid" aria-hidden="true"></div>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="hero__loc" data-enter="1">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg>
+            <span>Doha, Qatar</span>
+          </p>
 
-	</body>
+          <h1 class="hero__name" id="hero-title">
+            <span class="sr-only">Mohammad Rayyan</span>
+            <span class="hero__name-text" aria-hidden="true" data-decode>Mohammad Rayyan</span>
+          </h1>
+
+          <p class="hero__role">
+            <span class="sr-only">IT Business Analyst</span>
+            <span class="hero__role-text" aria-hidden="true" data-type>IT Business Analyst</span><span class="caret" aria-hidden="true" data-caret></span>
+          </p>
+
+          <p class="hero__summary" data-enter="2">
+            Computer Engineering graduate with two years of experience in business analysis and data-driven decision-making.
+            I translate complex systems into clear BRDs and FRDs, catch operational, SLA and UAT risks before they reach production,
+            and keep technical and business teams aligned. Most recently, I document and validate government e-services,
+            from requirements traceability to process modelling.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="assets/cv.pdf" download="Mohammad-Rayyan-IT-Business-Analyst-CV.pdf" data-enter="3">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+              <span>Download CV</span>
+            </a>
+            <a class="btn btn--outline" href="#cases" data-enter="4">View case studies</a>
+            <a class="btn btn--outline" href="#contact" data-enter="5">Contact me</a>
+          </div>
+        </div>
+
+        <!-- Requirement trace: where Mohammad works in a delivery cycle. Interactive on hover, focus and tap. -->
+        <figure class="trace" data-enter="6" aria-labelledby="trace-title">
+          <figcaption class="trace__head">
+            <span class="trace__title" id="trace-title">Requirement trace</span>
+            <span class="trace__meta">Hover or tap a stage</span>
+          </figcaption>
+
+          <div class="trace__diagram">
+            <svg class="trace__svg" viewBox="0 0 320 172" aria-hidden="true" focusable="false" data-trace-svg>
+              <defs>
+                <linearGradient id="trace-grad" x1="0" y1="0" x2="1" y2="1">
+                  <stop class="trace__stop-a" offset="0"/>
+                  <stop class="trace__stop-b" offset="1"/>
+                </linearGradient>
+              </defs>
+              <path class="trace__base" d="M48 36 H272 V136 H48"/>
+              <path class="trace__loop" d="M48 136 V36"/>
+              <path class="trace__draw" d="M48 36 H272 V136 H48" pathLength="548"/>
+              <circle class="trace__pulse" r="4" cx="0" cy="0">
+                <animateMotion dur="3.2s" begin="indefinite" fill="freeze" calcMode="linear" path="M48 36 H272 V136 H48 Z" data-trace-motion/>
+              </circle>
+            </svg>
+
+            <ol class="trace__nodes">
+              <li class="trace__slot trace__slot--1">
+                <button class="trace__node" type="button" aria-pressed="false" data-trace-node
+                  data-name="Business need"
+                  data-desc="I run client meetings to gather and analyse requirements, and flag operational gaps and process risks early.">
+                  <span class="trace__num" aria-hidden="true">01</span><span class="trace__label">Business need</span>
+                </button>
+              </li>
+              <li class="trace__slot trace__slot--2">
+                <button class="trace__node" type="button" aria-pressed="false" data-trace-node
+                  data-name="BRD"
+                  data-desc="Business requirements are documented in a BRD, so the client and the delivery team share one definition of scope.">
+                  <span class="trace__num" aria-hidden="true">02</span><span class="trace__label">BRD</span>
+                </button>
+              </li>
+              <li class="trace__slot trace__slot--3">
+                <button class="trace__node" type="button" aria-pressed="false" data-trace-node
+                  data-name="FRD"
+                  data-desc="Requirements become functional specs, draw.io flows and test cases that back-end and front-end teams build against.">
+                  <span class="trace__num" aria-hidden="true">03</span><span class="trace__label">FRD</span>
+                </button>
+              </li>
+              <li class="trace__slot trace__slot--4">
+                <button class="trace__node" type="button" aria-pressed="false" data-trace-node
+                  data-name="Build and QA"
+                  data-desc="I triage and finalise Jira tickets with the BE and FE teams, prioritising the risks most likely to delay the schedule.">
+                  <span class="trace__num" aria-hidden="true">04</span><span class="trace__label">Build &amp; QA</span>
+                </button>
+              </li>
+              <li class="trace__slot trace__slot--5">
+                <button class="trace__node" type="button" aria-pressed="false" data-trace-node
+                  data-name="UAT"
+                  data-desc="UAT sessions with client users, plus functional, usability, linguistic and performance testing before deployment.">
+                  <span class="trace__num" aria-hidden="true">05</span><span class="trace__label">UAT</span>
+                </button>
+              </li>
+              <li class="trace__slot trace__slot--6">
+                <button class="trace__node" type="button" aria-pressed="false" data-trace-node
+                  data-name="SLA monitoring"
+                  data-desc="After go-live I monitor compliance with the agreed performance metrics and flag non-compliance risks.">
+                  <span class="trace__num" aria-hidden="true">06</span><span class="trace__label">SLA</span>
+                </button>
+              </li>
+            </ol>
+            <span class="trace__loop-label" aria-hidden="true">feedback</span>
+          </div>
+
+          <div class="trace__detail" aria-live="polite">
+            <p class="trace__step"><span data-trace-index>01</span>&nbsp;/&nbsp;06</p>
+            <p class="trace__name" data-trace-name>Business need</p>
+            <p class="trace__desc" data-trace-desc>I run client meetings to gather and analyse requirements, and flag operational gaps and process risks early.</p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ Experience ============ -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title" id="experience-title">Experience</h2>
+          <p class="section__note">Four roles in Doha since 2023</p>
+        </header>
+
+        <!-- Scroll-linked timeline: the glowing marker travels down the rail as the page scrolls (main.js, initTimeline) -->
+        <div class="timeline-wrap" data-timeline>
+          <span class="timeline__fill" aria-hidden="true"></span>
+          <span class="timeline__cursor" aria-hidden="true"></span>
+        <ol class="timeline">
+          <li class="timeline__item is-current">
+            <p class="timeline__when">
+              <time datetime="2026-11-22">Nov 2026</time> – <span>Present</span>
+            </p>
+            <span class="timeline__node" aria-hidden="true"></span>
+            <article class="xp card card--violet" aria-labelledby="xp-0">
+              <header class="xp__head">
+                <div>
+                  <h3 class="xp__role" id="xp-0">Business Analyst</h3>
+                  <p class="xp__org">Advancya Technologies <span class="xp__place">Doha, Qatar</span></p>
+                </div>
+                <span class="badge badge--live">Current role</span>
+              </header>
+              <ul class="xp__list">
+                <li>Reviewed and validated AS-IS business process documents for government real-estate registration services, tracing each requirement back to SRS documents, user guides and technical system documentation.</li>
+                <li>Set up a standard review method across several service modules (foreign ownership, usufruct rights), covering which sources take priority, how gaps are found, and an open-questions log for client clarification.</li>
+                <li>Reviewed AI-generated documentation drafts for accuracy and completeness, and helped write the prompt rules the team uses to keep quality consistent across services.</li>
+                <li>Modelled end-to-end service journeys (portal and one-stop-shop channels) as process flowcharts, comparing related service variants and documenting their business rules and fee structures.</li>
+              </ul>
+              <ul class="tags" aria-label="Focus areas">
+                <li>AS-IS analysis</li><li>Traceability</li><li>Process modelling</li><li>Business rules</li><li>Government e-services</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline__item">
+            <p class="timeline__when">
+              <time datetime="2025-03-24">Mar 2025</time> – <time datetime="2026-11-16">Nov 2026</time>
+            </p>
+            <span class="timeline__node" aria-hidden="true"></span>
+            <article class="xp card card--violet" aria-labelledby="xp-1">
+              <header class="xp__head">
+                <div>
+                  <h3 class="xp__role" id="xp-1">Business Analyst</h3>
+                  <p class="xp__org">AppLab Qatar <span class="xp__place">Doha, Qatar</span></p>
+                </div>
+              </header>
+              <ul class="xp__list">
+                <li>Gathered client requirements in meetings and documented them as BRDs and FRDs.</li>
+                <li>Identified operational gaps and process risks before they reached delivery.</li>
+                <li>Supported the SLA project, monitoring compliance with agreed performance metrics and identifying non-compliance risks.</li>
+                <li>Conducted UAT sessions to reduce the risk of system failures before deployment.</li>
+                <li>Performed linguistic, functional, usability and performance testing on mobile and web apps.</li>
+              </ul>
+              <ul class="tags" aria-label="Focus areas">
+                <li>BRD</li><li>FRD</li><li>SLA</li><li>UAT</li><li>QA testing</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline__item">
+            <p class="timeline__when">
+              <time datetime="2024-12-24">Dec 2024</time> – <time datetime="2025-03-23">Mar 2025</time>
+            </p>
+            <span class="timeline__node" aria-hidden="true"></span>
+            <article class="xp card card--violet" aria-labelledby="xp-2">
+              <header class="xp__head">
+                <div>
+                  <h3 class="xp__role" id="xp-2">Business Analyst Trainee</h3>
+                  <p class="xp__org">AppLab Qatar <span class="xp__place">Doha, Qatar</span></p>
+                </div>
+              </header>
+              <ul class="xp__list">
+                <li>Resolved and finalised Jira tickets for back-end and front-end teams, prioritising high-impact risks to the schedule.</li>
+                <li>Documented AI use cases and supported system enhancements.</li>
+                <li>Integrated and verified content in WordPress and Drupal, and wrote the accompanying user guides.</li>
+              </ul>
+              <ul class="tags" aria-label="Focus areas">
+                <li>Jira</li><li>QA</li><li>AI use cases</li><li>WordPress</li><li>Drupal</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline__item">
+            <p class="timeline__when">
+              <time datetime="2023-07-03">Jul 2023</time> – <time datetime="2023-08-15">Aug 2023</time>
+            </p>
+            <span class="timeline__node" aria-hidden="true"></span>
+            <article class="xp card card--violet" aria-labelledby="xp-3">
+              <header class="xp__head">
+                <div>
+                  <h3 class="xp__role" id="xp-3">Intern</h3>
+                  <p class="xp__org">Gulf Business Machines (GBM) <span class="xp__place">Doha, Qatar</span></p>
+                </div>
+              </header>
+              <ul class="xp__list">
+                <li>Benchmarked and analysed fitness apps.</li>
+                <li>Built a foundation in the project lifecycle, stakeholder communication and task coordination.</li>
+              </ul>
+              <ul class="tags" aria-label="Focus areas">
+                <li>Benchmarking</li><li>Project management</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Case studies: horizontal scroll track ============
+         Desktop (fine pointer, ≥1024px, motion allowed): the section pins and vertical scroll moves the track sideways.
+         Touch / small screens: native swipe with scroll-snap. Reduced motion on desktop: a plain two-column grid. -->
+    <section class="cases" id="cases" aria-labelledby="cases-title" data-cases>
+      <div class="cases__pin" data-cases-pin>
+        <div class="cases__sticky">
+          <div class="container cases__head">
+            <div class="cases__intro">
+              <h2 class="section__title" id="cases-title">Case studies</h2>
+              <p class="cases__lede">Five engagements across government, education and sport, from requirements to release.</p>
+            </div>
+            <div class="cases__progress" aria-hidden="true">
+              <p class="cases__count"><span data-case-current>1</span> / 5</p>
+              <span class="cases__bar"><span class="cases__bar-fill" data-case-bar></span></span>
+            </div>
+          </div>
+
+          <div class="cases__viewport" data-cases-viewport>
+            <ol class="cases__track" data-cases-track>
+
+              <!-- Case: Ministry of Justice (Advancya Technologies) -->
+              <li class="case is-current" data-case>
+                <article class="case__card" aria-labelledby="case-moj-title">
+                  <p class="case__index">Case 1 of 5</p>
+                  <h3 class="case__title" id="case-moj-title">Ministry of Justice (MOJ)</h3>
+                  <p class="case__scope">Real Estate Registration System (SAK Phase 3)</p>
+                  <p class="case__org">Advancya Technologies</p>
+                  <div class="case__metric">
+                    <span class="case__num">20+</span>
+                    <span class="case__num-label">registration services with AS-IS documentation reviewed against approved sources</span>
+                  </div>
+                  <ul class="case__points">
+                    <li>Traced each process step, business rule and system message to an approved business source.</li>
+                    <li>Drew simplified flowcharts for paired services (property vs. property unit) showing how inputs and fees differ.</li>
+                    <li>Raised gaps between sources, such as inconsistent fee calculation rules, as structured client questions.</li>
+                  </ul>
+                  <ul class="tags" aria-label="Tools and deliverables">
+                    <li>AS-IS</li><li>Traceability</li><li>Process flows</li><li>Gap analysis</li>
+                  </ul>
+                  <button class="case__open" type="button" data-case-open>
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"/></svg>
+                    <span>View case details</span>
+                  </button>
+                  <span class="hold-ring" aria-hidden="true"></span>
+
+                  <template data-case-details>
+                    <div class="detail">
+                      <div class="detail__metrics">
+                        <p class="detail__metric"><span class="case__num">20+</span><span>registration services reviewed, including usufruct sale, gift, exchange, mortgage, extension, cancellation and court seizure</span></p>
+                      </div>
+                      <h3 class="detail__h">What I did</h3>
+                      <ul class="detail__list">
+                        <li>Reviewed AS-IS documentation for 20+ real-estate registration services, ensuring every process step, business rule and system message is traceable to an approved business source.</li>
+                        <li>Organized a large requirements repository (SRS, user guides, test cases, technical specifications) by service, removing duplicate and outdated versions so the team works from a clean source base.</li>
+                        <li>Designed simplified process flowcharts for paired services (property vs. property unit), with side-by-side notes on how their inputs, validations and fees differ.</li>
+                        <li>Found gaps and inconsistencies between requirement sources (for example fee calculation rules and requirements copied between services) and raised them as structured questions for the client.</li>
+                        <li>Applied shared registration rules (payment paths, AML referral, fee exemptions) consistently across all services to keep the documentation uniform.</li>
+                      </ul>
+                      <h3 class="detail__h">Services covered</h3>
+                      <ul class="tags">
+                        <li>Usufruct sale</li><li>Gift</li><li>Exchange</li><li>Mortgage</li><li>Extension</li><li>Cancellation</li><li>Court seizure</li><li>Foreign ownership</li>
+                      </ul>
+                      <h3 class="detail__h">Shared rules applied to every service</h3>
+                      <ul class="tags">
+                        <li>Payment paths</li><li>AML referral</li><li>Fee exemptions</li>
+                      </ul>
+                    </div>
+                  </template>
+                </article>
+              </li>
+
+              <!-- Case 1 -->
+              <li class="case" data-case>
+                <article class="case__card" aria-labelledby="case-1-title">
+                  <p class="case__index">Case 2 of 5</p>
+                  <h3 class="case__title" id="case-1-title">Alshaqab School</h3>
+                  <p class="case__scope">Booking, scheduling and payments platform</p>
+                  <p class="case__org">AppLab Qatar</p>
+                  <div class="case__metric">
+                    <span class="case__num">57%</span>
+                    <span class="case__num-label">increase in system efficiency after optimising the Arena plan and schedules module</span>
+                  </div>
+                  <ul class="case__points">
+                    <li>Integrated Google Pay and Apple Pay alongside existing CyberSource gateways to cut payment latency and speed up checkout.</li>
+                    <li>Automated bulk theory-class assignments, replacing one-by-one student allocation.</li>
+                    <li>Designed draw.io architecture flows, booking and payment test cases, and role-based user manuals.</li>
+                  </ul>
+                  <ul class="tags" aria-label="Tools and deliverables">
+                    <li>Payments</li><li>Scheduling</li><li>draw.io</li><li>Test cases</li><li>User manuals</li>
+                  </ul>
+                  <button class="case__open" type="button" data-case-open>
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"/></svg>
+                    <span>View case details</span>
+                  </button>
+                  <span class="hold-ring" aria-hidden="true"></span>
+
+                  <template data-case-details>
+                    <div class="detail">
+                      <div class="detail__metrics">
+                        <p class="detail__metric"><span class="case__num">57%</span><span>increase in system efficiency in the Arena plan and schedules module</span></p>
+                      </div>
+                      <h3 class="detail__h">What I did</h3>
+                      <ul class="detail__list">
+                        <li>Coordinated the optimisation of the Arena plan and schedules module, achieving a 57% increase in system efficiency.</li>
+                        <li>Integrated Google Pay and Apple Pay alongside the existing CyberSource gateways, reducing payment latency and speeding up client checkout.</li>
+                        <li>Streamlined administration by automating bulk theory-class assignments, replacing manual allocation of individual students.</li>
+                        <li>Designed system architecture flow diagrams in draw.io to visualise new functionality, and wrote test cases for the booking and payment modules.</li>
+                        <li>Wrote user manuals tailored to each role (Super Admin, Finance and Students) to speed up onboarding and support.</li>
+                      </ul>
+                      <h3 class="detail__h">Deliverables</h3>
+                      <ul class="tags">
+                        <li>Architecture flows (draw.io)</li><li>Booking test cases</li><li>Payment test cases</li><li>Super Admin manual</li><li>Finance manual</li><li>Student manual</li>
+                      </ul>
+                    </div>
+                  </template>
+                </article>
+              </li>
+
+              <!-- Case 2 -->
+              <li class="case" data-case>
+                <article class="case__card" aria-labelledby="case-2-title">
+                  <p class="case__index">Case 3 of 5</p>
+                  <h3 class="case__title" id="case-2-title">Manateq</h3>
+                  <p class="case__scope">Website and chatbot</p>
+                  <p class="case__org">AppLab Qatar</p>
+                  <div class="case__docs" aria-label="Documents produced">
+                    <span class="doc"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg>BRD</span>
+                    <span class="doc"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg>Chatbot test cases</span>
+                    <span class="doc"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg>WordPress manual</span>
+                  </div>
+                  <ul class="case__points">
+                    <li>Authored the Business Requirement Documents for the website and chatbot.</li>
+                    <li>Wrote QA test cases for the chatbot to verify that automated responses are accurate.</li>
+                    <li>Created step-by-step WordPress manuals so client administrators can manage content on their own.</li>
+                  </ul>
+                  <ul class="tags" aria-label="Tools and deliverables">
+                    <li>BRD</li><li>Chatbot QA</li><li>WordPress</li><li>User manuals</li>
+                  </ul>
+                  <button class="case__open" type="button" data-case-open>
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"/></svg>
+                    <span>View case details</span>
+                  </button>
+                  <span class="hold-ring" aria-hidden="true"></span>
+
+                  <template data-case-details>
+                    <div class="detail">
+                      <h3 class="detail__h">What I did</h3>
+                      <ul class="detail__list">
+                        <li>Authored comprehensive Business Requirement Documents (BRDs) for the platform.</li>
+                        <li>Engineered rigorous QA test cases for the chatbot to make sure its automated responses are accurate.</li>
+                        <li>Created step-by-step WordPress user manuals, so client administrators can handle content integration and updates themselves.</li>
+                      </ul>
+                      <h3 class="detail__h">Deliverables</h3>
+                      <ul class="tags">
+                        <li>Business Requirement Documents</li><li>Chatbot QA test cases</li><li>WordPress user manuals</li>
+                      </ul>
+                    </div>
+                  </template>
+                </article>
+              </li>
+
+              <!-- Case 3 -->
+              <li class="case" data-case>
+                <article class="case__card" aria-labelledby="case-3-title">
+                  <p class="case__index">Case 4 of 5</p>
+                  <h3 class="case__title" id="case-3-title">Qatar University</h3>
+                  <p class="case__scope">Senior design project and student services platforms</p>
+                  <p class="case__org">AppLab Qatar</p>
+                  <div class="case__metric">
+                    <span class="case__num">43%</span>
+                    <span class="case__num-label">lower operational cost than drone surveillance, with a first-place senior design award</span>
+                  </div>
+                  <ul class="case__points">
+                    <li>Engineered an automated marathon tracking and safety system using GPS and IMU sensors.</li>
+                    <li>Detected participant fainting and route deviation, sending real-time alerts and location data to a central database.</li>
+                    <li>For student service platforms: benchmarking, draw.io logic mapping, a scope presentation and wireframes.</li>
+                  </ul>
+                  <ul class="tags" aria-label="Tools and deliverables">
+                    <li>GPS</li><li>IMU sensors</li><li>Database alerts</li><li>Wireframes</li><li>draw.io</li>
+                  </ul>
+                  <button class="case__open" type="button" data-case-open>
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"/></svg>
+                    <span>View case details</span>
+                  </button>
+                  <span class="hold-ring" aria-hidden="true"></span>
+
+                  <template data-case-details>
+                    <div class="detail">
+                      <p class="detail__award">
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-award"/></svg>
+                        <span>First place, senior design project competition, Qatar University</span>
+                      </p>
+                      <div class="detail__metrics">
+                        <p class="detail__metric"><span class="case__num">43%</span><span>lower operational cost by removing the need for drone surveillance</span></p>
+                      </div>
+                      <h3 class="detail__h">Senior design: marathon tracking and safety system</h3>
+                      <ul class="detail__list">
+                        <li>Designed and built a fully automated system at the department's request to track marathon participants' position and location.</li>
+                        <li>Integrated GPS and IMU sensors to detect fainting and route deviation (cheating attempts).</li>
+                        <li>Sent real-time alerts and location data to a centralised database.</li>
+                      </ul>
+                      <h3 class="detail__h">Student services platforms</h3>
+                      <ul class="detail__list">
+                        <li>Carried out comparative benchmarking and mapped complex system logic with draw.io flow diagrams.</li>
+                        <li>Presented the project scope to stakeholders, with wireframes to agree functional requirements and project taxonomy.</li>
+                      </ul>
+                    </div>
+                  </template>
+                </article>
+              </li>
+
+              <!-- Case 4 -->
+              <li class="case" data-case>
+                <article class="case__card" aria-labelledby="case-4-title">
+                  <p class="case__index">Case 5 of 5</p>
+                  <h3 class="case__title" id="case-4-title">Qatar Olympic Committee</h3>
+                  <p class="case__scope">New digital services</p>
+                  <p class="case__org">AppLab Qatar</p>
+                  <div class="case__docs" aria-label="Documents produced">
+                    <span class="doc"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg>Benchmark</span>
+                    <span class="doc"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg>UI wireframes</span>
+                    <span class="doc"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg>Drupal manuals</span>
+                  </div>
+                  <ul class="case__points">
+                    <li>Ran competitive benchmarking to shape the new digital services.</li>
+                    <li>Designed UI wireframes to guide their structure and development.</li>
+                    <li>Wrote Drupal CMS user manuals for non-technical staff.</li>
+                  </ul>
+                  <ul class="tags" aria-label="Tools and deliverables">
+                    <li>Benchmarking</li><li>Wireframes</li><li>Drupal</li><li>User manuals</li>
+                  </ul>
+                  <button class="case__open" type="button" data-case-open>
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"/></svg>
+                    <span>View case details</span>
+                  </button>
+                  <span class="hold-ring" aria-hidden="true"></span>
+
+                  <template data-case-details>
+                    <div class="detail">
+                      <h3 class="detail__h">What I did</h3>
+                      <ul class="detail__list">
+                        <li>Conducted competitive benchmarking to inform the new digital services.</li>
+                        <li>Designed UI wireframes to guide the structural development of those services.</li>
+                        <li>Authored detailed Drupal CMS user manuals that simplify daily content administration for non-technical staff.</li>
+                      </ul>
+                      <h3 class="detail__h">Deliverables</h3>
+                      <ul class="tags">
+                        <li>Competitive benchmark</li><li>UI wireframes</li><li>Drupal CMS user manuals</li>
+                      </ul>
+                    </div>
+                  </template>
+                </article>
+              </li>
+            </ol>
+          </div>
+
+          <p class="container cases__hint">
+            <span class="cases__hint--scroll">Keep scrolling to move through the cases, or open one for the full details.</span>
+            <span class="cases__hint--touch">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pointer"/></svg>
+              Swipe to browse. Press and hold a case to open its details.
+            </span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Skills & credentials ============ -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title" id="skills-title">Skills and credentials</h2>
+          <p class="section__note">B.Sc. Computer Engineering, five certificates</p>
+        </header>
+
+        <dl class="spec">
+          <div class="spec__row">
+            <dt class="spec__key">Core BA and QA</dt>
+            <dd class="spec__val">
+              <ul class="chips chips--core">
+                <li>Requirements elicitation</li><li>BRD / FRD</li><li>UAT and QA testing</li><li>SLA monitoring</li>
+                <li>Risk and gap analysis</li><li>Wireframing</li><li>User manuals</li>
+              </ul>
+            </dd>
+          </div>
+          <div class="spec__row">
+            <dt class="spec__key">Software and platforms</dt>
+            <dd class="spec__val">
+              <ul class="chips">
+                <li>Power BI</li><li>Azure</li><li>SQL Server</li><li>Microsoft 365 (Excel, PowerPoint, Word)</li><li>Jira</li><li>draw.io</li>
+                <li>WordPress</li><li>Drupal</li><li>Anaconda</li><li>Visual Studio</li><li>Eclipse</li>
+              </ul>
+            </dd>
+          </div>
+          <div class="spec__row">
+            <dt class="spec__key">Programming and data</dt>
+            <dd class="spec__val">
+              <ul class="chips chips--mono">
+                <li>SQL</li><li>Python</li><li>Java</li><li>C++</li><li>MATLAB</li>
+              </ul>
+            </dd>
+          </div>
+          <div class="spec__row">
+            <dt class="spec__key">Languages</dt>
+            <dd class="spec__val">
+              <ul class="chips">
+                <li>English</li><li>Arabic</li>
+              </ul>
+            </dd>
+          </div>
+        </dl>
+
+        <div class="creds">
+          <article class="cred card card--blue" aria-labelledby="edu-title">
+            <svg class="icon cred__icon" aria-hidden="true" focusable="false"><use href="#i-cap"/></svg>
+            <h3 class="cred__title" id="edu-title">Education</h3>
+            <p class="cred__main">B.Sc. in Computer Engineering</p>
+            <p class="cred__sub">Qatar University, Doha <span class="cred__years">2019 – 2024</span></p>
+            <p class="cred__award">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-award"/></svg>
+              <span>First place, senior design project competition</span>
+            </p>
+          </article>
+
+          <article class="cred card card--blue" aria-labelledby="cert-title">
+            <svg class="icon cred__icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg>
+            <h3 class="cred__title" id="cert-title">Certifications</h3>
+            <ul class="certs">
+              <li><span class="certs__name">Power BI Data Analyst Professional Certificate</span><span class="certs__by">Microsoft</span></li>
+              <li><span class="certs__name">Foundations of Project Management</span><span class="certs__by">Google</span></li>
+              <li><span class="certs__name">Machine Learning for All</span><span class="certs__by">University of London</span></li>
+              <li><span class="certs__name">Data Analysis with Python</span><span class="certs__by">IBM</span></li>
+              <li><span class="certs__name">Introduction to Microsoft Azure Cloud Services</span><span class="certs__by">Microsoft</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__inner">
+        <div class="contact__intro">
+          <h2 class="section__title contact__title" id="contact-title">Let’s talk</h2>
+          <p class="contact__text">Based in Doha, Qatar. Reach me by email or phone, or connect on LinkedIn.</p>
+          <a class="btn btn--primary" href="assets/cv.pdf" download="Mohammad-Rayyan-IT-Business-Analyst-CV.pdf">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+            <span>Download CV</span>
+          </a>
+        </div>
+
+        <ul class="contact__list">
+          <li class="contact__item">
+            <a class="contact__link" href="mailto:mo7amad.rayyan@gmail.com">
+              <span class="contact__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg></span>
+              <span class="contact__text-wrap">
+                <span class="contact__label">Email</span>
+                <span class="contact__value">mo7amad.rayyan<wbr>@gmail.com</span>
+              </span>
+            </a>
+            <button class="copy-btn" type="button" data-copy="mo7amad.rayyan@gmail.com" aria-label="Copy email address" hidden>
+              <svg class="icon icon--copy" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg>
+              <svg class="icon icon--done" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>
+              <span data-copy-label>Copy</span>
+            </button>
+          </li>
+          <li class="contact__item">
+            <a class="contact__link" href="tel:+97474479806">
+              <span class="contact__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg></span>
+              <span class="contact__text-wrap">
+                <span class="contact__label">Mobile</span>
+                <span class="contact__value">+974 7447 9806</span>
+              </span>
+            </a>
+          </li>
+          <li class="contact__item">
+            <a class="contact__link" href="https://www.linkedin.com/in/mohammadrayyan2000" target="_blank" rel="noopener noreferrer">
+              <span class="contact__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg></span>
+              <span class="contact__text-wrap">
+                <span class="contact__label">LinkedIn</span>
+                <span class="contact__value">linkedin.com/in/<wbr>mohammadrayyan2000</span>
+              </span>
+              <svg class="icon contact__ext" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg>
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </li>
+          <li class="contact__item">
+            <a class="contact__link" href="https://github.com/m7ray" target="_blank" rel="noopener noreferrer">
+              <span class="contact__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"/></svg></span>
+              <span class="contact__text-wrap">
+                <span class="contact__label">GitHub</span>
+                <span class="contact__value">github.com/m7ray</span>
+              </span>
+              <svg class="icon contact__ext" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg>
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="site-footer__top" href="#top">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up"/></svg>
+        <span>Back to top</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Case details: a native <dialog> (focus handling, Esc to close). Content is cloned from each case's <template>. -->
+  <dialog class="modal" id="case-modal" aria-labelledby="modal-title" data-modal>
+    <div class="modal__panel" data-modal-panel>
+      <span class="modal__grab" aria-hidden="true"></span>
+      <header class="modal__head">
+        <div>
+          <p class="modal__index" data-modal-index></p>
+          <h2 class="modal__title" id="modal-title" data-modal-title></h2>
+          <p class="modal__scope" data-modal-scope></p>
+          <p class="modal__org" data-modal-org></p>
+        </div>
+        <button class="icon-btn" type="button" aria-label="Close case details" data-modal-close>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-x"/></svg>
+        </button>
+      </header>
+      <div class="modal__body" data-modal-body></div>
+    </div>
+  </dialog>
+
+  <p class="sr-only" role="status" data-status></p>
+</body>
 </html>
-

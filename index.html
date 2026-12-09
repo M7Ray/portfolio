@@ -78,6 +78,7 @@
         <ul class="nav__list">
           <li><a class="nav__link" href="#experience">Experience</a></li>
           <li><a class="nav__link" href="#cases">Case studies</a></li>
+          <li><a class="nav__link" href="#data">Data projects</a></li>
           <li><a class="nav__link" href="#skills">Skills</a></li>
           <li><a class="nav__link" href="#contact">Contact</a></li>
         </ul>
@@ -133,7 +134,7 @@
             Computer Engineering graduate with two years of experience in business analysis and data-driven decision-making.
             I translate complex systems into clear BRDs and FRDs, catch operational, SLA and UAT risks before they reach production,
             and keep technical and business teams aligned. Most recently, I document and validate government e-services,
-            from requirements traceability to process modelling.
+            from requirements traceability to BPMN process modelling.
           </p>
 
           <div class="hero__actions">
@@ -255,10 +256,10 @@
                 <li>Reviewed and validated AS-IS business process documents for government real-estate registration services, tracing each requirement back to SRS documents, user guides and technical system documentation.</li>
                 <li>Set up a standard review method across several service modules (foreign ownership, usufruct rights), covering which sources take priority, how gaps are found, and an open-questions log for client clarification.</li>
                 <li>Reviewed AI-generated documentation drafts for accuracy and completeness, and helped write the prompt rules the team uses to keep quality consistent across services.</li>
-                <li>Modelled end-to-end service journeys (portal and one-stop-shop channels) as process flowcharts, comparing related service variants and documenting their business rules and fee structures.</li>
+                <li>Modelled end-to-end service journeys (portal and one-stop-shop channels) as BPMN process flows, comparing related service variants and documenting their business rules and fee structures.</li>
               </ul>
               <ul class="tags" aria-label="Focus areas">
-                <li>AS-IS analysis</li><li>Traceability</li><li>Process modelling</li><li>Business rules</li><li>Government e-services</li>
+                <li>AS-IS analysis</li><li>Traceability</li><li>BPMN process modelling</li><li>Business rules</li><li>Government e-services</li>
               </ul>
             </article>
           </li>
@@ -374,7 +375,7 @@
                     <li>Raised gaps between sources, such as inconsistent fee calculation rules, as structured client questions.</li>
                   </ul>
                   <ul class="tags" aria-label="Tools and deliverables">
-                    <li>AS-IS</li><li>Traceability</li><li>Process flows</li><li>Gap analysis</li>
+                    <li>AS-IS</li><li>BPMN</li><li>Traceability</li><li>Gap analysis</li>
                   </ul>
                   <button class="case__open" type="button" data-case-open>
                     <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"/></svg>
@@ -604,6 +605,100 @@
       </div>
     </section>
 
+    <!-- ============ Data projects ============ -->
+    <section class="section" id="data" aria-labelledby="data-title">
+      <div class="container">
+        <header class="section__head">
+          <div>
+            <h2 class="section__title" id="data-title">From data to decisions</h2>
+            <p class="section__lede">Independent analysis projects using public datasets</p>
+          </div>
+        </header>
+
+        <div class="dp-grid">
+          <article class="dp card card--blue" aria-labelledby="dp-sales">
+            <img class="dp__img" src="assets/img/sales-dashboard.jpg" width="960" height="539" loading="lazy" decoding="async" alt="Power BI sales overview dashboard comparing sales with budget by month, customer, product and city">
+            <div class="dp__body">
+              <h3 class="dp__title" id="dp-sales">Sales performance against budget</h3>
+              <ul class="tags" aria-label="Tools"><li>SQL Server</li><li>Power BI</li><li>DAX</li><li>Data modelling</li></ul>
+              <p class="dp__label">Business question</p>
+              <p class="dp__q">How are sales tracking against budget, and which customers, products and cities drive them?</p>
+              <p class="dp__label">Key findings</p>
+              <ul class="dp__list">
+                  <li>Sales reached 22.24M against a 21.1M budget, 1.14M above target.</li>
+                  <li>Bikes made up about 95% of sales, so performance depends on a single category.</li>
+                  <li>Three linked dashboards (sales, customers, products) let managers drill from the total down to one customer or product.</li>
+              </ul>
+              <a class="dp__link" href="https://github.com/M7Ray/Sales" target="_blank" rel="noopener noreferrer">
+                <span>View on GitHub</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg><span class="sr-only">(opens in a new tab)</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="dp card card--blue" aria-labelledby="dp-hr">
+            <img class="dp__img" src="assets/img/hr-dashboard.jpg" width="960" height="526" loading="lazy" decoding="async" alt="Power BI HR dashboard showing employee attrition by education, age group and job role">
+            <div class="dp__body">
+              <h3 class="dp__title" id="dp-hr">Employee attrition</h3>
+              <ul class="tags" aria-label="Tools"><li>Power BI</li><li>Power Query</li><li>Data visualisation</li></ul>
+              <p class="dp__label">Business question</p>
+              <p class="dp__q">Which employees are most likely to leave, and where should HR focus its retention efforts?</p>
+              <p class="dp__label">Key findings</p>
+              <ul class="dp__list">
+                  <li>237 of 1,470 employees left, an attrition rate of 16.1%.</li>
+                  <li>The 26–35 age group had the most leavers (116 employees).</li>
+                  <li>Laboratory technicians, sales executives and research scientists had the highest attrition by role.</li>
+              </ul>
+              <a class="dp__link" href="https://github.com/M7Ray/M7Ray-HR-Analysis" target="_blank" rel="noopener noreferrer">
+                <span>View on GitHub</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg><span class="sr-only">(opens in a new tab)</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="dp card card--blue" aria-labelledby="dp-credit">
+            <img class="dp__img" src="assets/img/credit-dashboard.jpg" width="960" height="536" loading="lazy" decoding="async" alt="Power BI credit card dashboard showing spending by card type, category, gender and city">
+            <div class="dp__body">
+              <h3 class="dp__title" id="dp-credit">Credit card spending</h3>
+              <ul class="tags" aria-label="Tools"><li>Power BI</li><li>Data visualisation</li><li>Customer segmentation</li></ul>
+              <p class="dp__label">Business question</p>
+              <p class="dp__q">How do customers spend across card types, spending categories and cities?</p>
+              <p class="dp__label">Key findings</p>
+              <ul class="dp__list">
+                  <li>Analysed 26,050 transactions worth 4,075M across Gold, Platinum, Signature and Silver cards.</li>
+                  <li>Bills were the largest spending category, followed by food and fuel.</li>
+                  <li>Greater Mumbai, Bengaluru, Ahmedabad and Delhi led spending, each with roughly 560–580M.</li>
+              </ul>
+              <a class="dp__link" href="https://github.com/M7Ray/CreditCardAnalysis" target="_blank" rel="noopener noreferrer">
+                <span>View on GitHub</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg><span class="sr-only">(opens in a new tab)</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="dp-more">
+          <h3 class="dp-more__title">Also explored</h3>
+          <div class="dp-more__grid">
+          <article class="dp-mini card card--blue">
+            <h4 class="dp-mini__title">Heart disease prediction</h4>
+            <p class="dp-mini__text">Compared four classification models on a public heart-failure dataset. Random Forest performed best, with 88% accuracy and an F1 score of 0.89.</p>
+            <ul class="tags" aria-label="Tools"><li>Python</li><li>scikit-learn</li><li>Machine learning</li></ul>
+            <a class="dp__link" href="https://github.com/M7Ray/Heart-Disease-Detection" target="_blank" rel="noopener noreferrer">
+              <span>View on GitHub</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg><span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </article>
+
+          <article class="dp-mini card card--blue">
+            <h4 class="dp-mini__title">House price analysis</h4>
+            <p class="dp-mini__text">Analysed 21,600 home sales for a real-estate investment scenario. A polynomial regression model explained about 70% of price variation on unseen data.</p>
+            <ul class="tags" aria-label="Tools"><li>Python</li><li>pandas</li><li>Regression</li></ul>
+            <a class="dp__link" href="https://github.com/M7Ray/House-Pricing" target="_blank" rel="noopener noreferrer">
+              <span>View on GitHub</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg><span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ Skills & credentials ============ -->
     <section class="section" id="skills" aria-labelledby="skills-title">
       <div class="container">
@@ -617,8 +712,9 @@
             <dt class="spec__key">Core BA and QA</dt>
             <dd class="spec__val">
               <ul class="chips chips--core">
-                <li>Requirements elicitation</li><li>BRD / FRD</li><li>UAT and QA testing</li><li>SLA monitoring</li>
-                <li>Risk and gap analysis</li><li>Wireframing</li><li>User manuals</li>
+                <li>Requirements elicitation</li><li>BRD / FRD</li><li>AS-IS process analysis</li><li>BPMN process modelling</li>
+                <li>Requirements traceability</li><li>Risk and gap analysis</li><li>UAT and QA testing</li><li>SLA monitoring</li>
+                <li>Stakeholder management</li><li>Wireframing</li><li>User manuals</li>
               </ul>
             </dd>
           </div>

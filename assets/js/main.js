@@ -98,7 +98,7 @@
     var nav = $('#site-nav');
     var menuBtn = $('[data-menu-toggle]');
     var links = $$('.nav__link');
-    var compactQuery = window.matchMedia('(max-width: 860px)');
+    var compactQuery = window.matchMedia('(max-width: 1080px)');
 
     function onScroll() {
       if (header) header.classList.toggle('is-scrolled', window.scrollY > 8);
@@ -395,7 +395,7 @@
       var last = items[items.length - 1];
       var padRight = parseFloat(window.getComputedStyle(track).paddingRight) || 0;
       distance = Math.max(0, last.offsetLeft + last.offsetWidth + padRight - viewport.clientWidth);
-      pin.style.setProperty('--pin-h', (window.innerHeight + distance) + 'px');
+      pin.style.setProperty('--pin-h', ($('.cases__sticky', section).offsetHeight + distance) + 'px');
       onWindowScroll();
     }
 
